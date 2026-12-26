@@ -3,3 +3,10 @@
 __pycache__/
 node_modules/
 .DS_Store
+
+# Fichiers médias et env virtuel
+__pycache__/
+.venv/
+*.mp3
+*.wav
+*.mp4
